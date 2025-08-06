@@ -1,0 +1,5 @@
+{
+    "Easy": ["cat", "dog", "fish", "bird", "tree"],
+    "Medium": ["apple", "banana", "grapes", "orange", "peach"],
+    "Hard": ["elephant", "giraffe", "rhinoceros", "hippopotamus", "caterpillar"]
+}
